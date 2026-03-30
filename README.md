@@ -5,11 +5,10 @@
       <link rel="shortcut icon" href="favicon.png" type="image/png"> 
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-      <meta name="description"
+      <meta name="saurav"
          content="With the divine grace of the almighty, inviting you and your family to Sonali's wedding to be held on 29th November at Ashirwad Garden, Ratu, Ranchi from 7:00 PM onwards.">
       <meta name="author" content="Vinit Shahdeo">
       <meta name="email" content="vinitshahdeo@gmail.com">
-      <meta name="copyright" content="Vinit Shahdeo 2020" />
       <meta property="og:type" content="website" />
       <meta property="og:title" content="Wedding Invitation | 29th Nov | Ashirwad Garden, Ranchi" />
       <meta property="og:description"
@@ -75,21 +74,8 @@
       <script src='https://cdn.jsdelivr.net/gh/timoschaefer/jQuery-Sakura/jquery-sakura.min.js'></script>
       <script  src="./js/script.js"></script>
    </body>
-<!---
-   _____                     __  __            ____        __     
-  / ___/____ __   _____     / /_/ /_  ___     / __ \____ _/ /____ 
-  \__ \/ __ `/ | / / _ \   / __/ __ \/ _ \   / / / / __ `/ __/ _ \
- ___/ / /_/ /| |/ /  __/  / /_/ / / /  __/  / /_/ / /_/ / /_/  __/
-/____/\__,_/ |___/\___/   \__/_/ /_/\___/  /_____/\__,_/\__/\___/ 
-    _   __              ___  ____       ___   ____ ___   ____     
-   / | / /___ _   __   |__ \/ __ \     |__ \ / __ \__ \ / __ \    
-  /  |/ / __ \ | / /   __/ / /_/ /     __/ // / / /_/ // / / /    
- / /|  / /_/ / |/ /   / __/\__, /     / __// /_/ / __// /_/ /     
-/_/ |_/\____/|___/   /____/____( )   /____/\____/____/\____/      
-                               |/                                 
--->
 
-<!--
+
 
 With the divine grace of the almighty,
 I cordially invite you and your family to
